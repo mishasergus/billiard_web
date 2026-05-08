@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class = "header-wrap flex">
+                <img src = "./images/лого школи 1.png" alt = "logo">
+                <nav>
+                    <ul class = "header-menu flex">
+                        <li><a href="#" class="pasive">Головна</a></li>
+                        <li><a href="#" class="pasive">Про нас</a></li>
+                        <li><a href="#" class="active">Математика</a></li>
+                    </ul>
+                </nav>
+                <button class = "header-btn">Приєднатися</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section>
+                <div class = "section1-wrap flex">
+                    <button class = "section1-btn">математика&JavaScript</button>
+                </div>
+            </section>
+            <section>
+                <div class = "section2-wrap flex">
+                    <div class = "items grid">
+                        <div class = "item flex">
+                            <input type = "number" id = "number1" placeholder="Введіть перше число" class="input">
+                            <input type = "number" id = "number2" placeholder="Введіть друге число" class="input">
+                            <select id="operation" class="select">
+                                <option value="+" class="option">+</option>
+                                <option value="-" class="option">-</option>
+                                <option value="*" class="option">*</option>
+                                <option value="/" class="option">/</option>
+                            </select>
+                            <button id="calculate-btn" class="btn">Обчислити</button>
+                            <p id="result1" class="result"></p>
+                        </div>
+                        <div class = "item flex">
+                            <input type = "number" id = "number3" placeholder="Введіть перше число" class="input">
+                            <input type = "number" id = "number4" placeholder="Введіть друге число" class="input">
+                            <button id="compare-btn" class="btn">Порівняти</button>
+                            <p id="result2" class="result"></p>
+                        </div>
+                        <div class = "item flex">
+                            <input type = "number" id = "numberA" placeholder="A" class="input">
+                            <input type = "number" id = "numberB" placeholder="B" class="input">
+                            <input type = "number" id = "numberC" placeholder="C" class="input">
+                            <button id="x-btn" class="btn">Порівняти</button>
+                            <p id="result3" class="result"></p>
+                        </div>
+                        <div class = "item flex">
+                            
+                        </div>
+                        <div class = "item flex">
+                            
+                        </div>
+                        <div class = "item flex">
+                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+
+        </div>
+    </footer>
+    <script src="./js/app.js"></script>
+</body>
+</html>
