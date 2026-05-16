@@ -155,5 +155,98 @@ ul{
     font-size: 20px;
     line-height: 100%;
     color: var(--light-blue);
+    white-space: pre-line;
 }
 
+.difficulty{
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2, 1fr);
+    align-items: center;
+    justify-items: center;
+    gap: 10px;
+}
+.difficulty-level-text{
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    color: var(--white);
+}
+.login-form{
+    position: absolute;
+    margin-top: 120px;
+    padding: 30px;
+    background-color: var(--blue);
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 30%;
+    margin-left: 35%;
+    display: none;
+}
+
+.form-input{
+    border: none;
+    background-color: var(--white);
+    height: 25px;
+    width: 250px;
+    padding: 5px;
+    color: var(--blue);
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+}
+
+.login-btn{
+    height: 50px;
+    width: 250px;
+    background-color: var(--dark-blue);
+    border:none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    color: var(--light-blue);
+}
+
+.difficulty-rock-scissors{
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2, 1fr);
+    align-items: center;
+    justify-items: center;
+    gap: 10px;
+}
+
+.billiard-form{
+    position: absolute;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 1300px;
+    height: 600px;
+    background-color: var(--blue);
+    border: var(--main) 3px solid;
+    align-items: center;
+    justify-content: center;
+    gap: 3%;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    color: var(--white);
+    display: none;
+
+}
+.billiard-game{
+    width: 800px;
+    height: 400px;
+    border: 2px var(--main) solid;
+}
+#close-billiard-menu{
+    width: 30px;
+    height: 30px;
+}
+.billiard-menu{
+    flex-direction: column;
+    gap: 10px
+}

@@ -24,6 +24,24 @@
     </header>
     <main>
         <div class="container">
+            <form class = "login-form flex">
+            <input type="text" placeholder="Логін" id="login-input"  class="form-input">
+            <input type="password" placeholder="Пароль" id="password-input" class="form-input">
+            <button class="login-btn" type="submit">Увійти</button>
+        </form>
+        <div class = "billiard-form flex">
+            <canvas class = "billiard-game" width="800" height="400"></canvas>
+            <div class = "billiard-menu flex">
+                <button id="close-billiard-menu" class="btn">X</button>
+                <p class = "billiard-menu-text">Name of first player:</p>
+                <input type = "text" id = "first-player-name" placeholder="Player 1" class="input">
+                <p class = "billiard-menu-text">Name of second player:</p>
+                <input type = "text" id = "second-player-name" placeholder="Player 2" class="input">
+                <button id="first-player-start-btn" class="btn">First Player Starts</button>
+                <button id="second-player-start-btn" class="btn">Second Player Starts</button>
+                <p id = "billiard-result" class="result">Player: 1 <br> Points: 0</p>
+            </div>
+        </div>
             <section>
                 <div class = "section1-wrap flex">
                     <button class = "section1-btn">математика&JavaScript</button>
@@ -58,13 +76,35 @@
                             <p id="result3" class="result"></p>
                         </div>
                         <div class = "item flex">
-                            
+                            <div class = "difficulty grid">
+                                <p class = "difficulty-level-text">10</p>
+                                <p class = "difficulty-level-text">100</p>
+                                <p class = "difficulty-level-text">1000</p>
+                                <input type="radio" id = "radio1">
+                                <input type="radio" id = "radio2">
+                                <input type="radio" id = "radio3">
+                            </div>
+                            <input type = "number" id = "numberGuesser" placeholder="Вгадай число" class="input">
+                            <button id="guess-btn" class="btn">Вгадати</button>
+                            <p id="result4" class="result"></p>
                         </div>
                         <div class = "item flex">
-                            
+                            <div class = "difficulty-rock-scissors grid">
+                                <p class = "difficulty-level-text">default</p>
+                                <p class = "difficulty-level-text">pro</p>
+                                <input type="radio" id = "radio4">
+                                <input type="radio" id = "radio5">
+                            </div>
+                            <select id="choise-rsp" class="select">
+                                <option value="rock" id = "rock">rock</option>
+                                <option value="scissors" id = "scissors">scissors</option>
+                                <option value="paper" id = "paper">paper</option>
+                            </select>
+                            <button id="rsp-btn" class="btn">Грати</button>
+                            <p id="result5" class="result"></p>
                         </div>
                         <div class = "item flex">
-                            
+                            <button id="billiard-button" class="btn">Більярд</button>
                         </div>
                     </div>
                 </div>
